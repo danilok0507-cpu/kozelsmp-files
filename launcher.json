@@ -1,0 +1,71 @@
+{
+  "revision": 3,
+  "launcherVersion": "1.0.0",
+  "launcherUrl": "https://github.com/danilok0507-cpu/kozelsmp-files/releases/tag/launcher-1.0.0",
+  "server": "f1.rustix.me:35103",
+  "minecraft": "1.21.11",
+  "fabric": "0.19.3",
+  "links": [],
+  "news": [
+    {
+      "date": "24.12.2026",
+      "title": "Прибор ночного видения",
+      "text": "Две линзы и зелёная картинка для ночных вылазок. Ищи прибор в аирдропах 2 и 3 тира. Зажми N, чтобы включить или выключить его, короткое нажатие N по-прежнему включает фонарик. Осторожно: днём, у ламп и от чужого фонаря линзы засвечивает."
+    },
+    {
+      "date": "24.12.2026",
+      "title": "Ходьба с открытым инвентарём",
+      "text": "Теперь можно идти, пока открыт инвентарь или ящик. Бежать и прыгать при этом нельзя, а если открыть инвентарь на бегу, перейдёшь на шаг."
+    }
+  ],
+  "mods": [
+    {
+      "file": "Zombie-1.3.293-Fabric-1.21.11.jar",
+      "size": 24440171,
+      "sha1": "f26ed79837aa8ceea841fba9d644e9741c1f681d",
+      "url": "https://github.com/danilok0507-cpu/kozelsmp-files/releases/download/zombie-1.3.293/Zombie-1.3.293-Fabric-1.21.11.jar"
+    },
+    {
+      "file": "fabric-api-0.141.6+1.21.11.jar",
+      "size": 2426039,
+      "sha1": "c98467cbbaf4d197377266795ae015f4130d65b6",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar"
+    },
+    {
+      "file": "voicechat-fabric-1.21.11-2.6.19.jar",
+      "size": 5576843,
+      "sha1": "2127c97adc2a79ef3a1a709dae47a7342202690e",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/qe3i54tK/voicechat-fabric-1.21.11-2.6.19.jar"
+    },
+    {
+      "file": "sodium-fabric-0.8.13-beta.1+mc1.21.11.jar",
+      "size": 1907837,
+      "sha1": "6bb09cfd07a8b143c557b9c549f0e2162b174dc1",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/1Zzoi12t/sodium-fabric-0.8.13-beta.1%2Bmc1.21.11.jar"
+    },
+    {
+      "file": "lithium-fabric-0.21.4+mc1.21.11.jar",
+      "size": 900462,
+      "sha1": "203bdcb26e97b3217b045e1182651a7d7b6462ec",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Ow7wA0kG/lithium-fabric-0.21.4%2Bmc1.21.11.jar"
+    },
+    {
+      "file": "ferritecore-8.2.0-fabric.jar",
+      "size": 80138,
+      "sha1": "c2e2f5e008f5bc9f401dfad8ca94909917006b65",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/Ii0gP3D8/ferritecore-8.2.0-fabric.jar"
+    },
+    {
+      "file": "entityculling-fabric-1.10.4-mc1.21.11.jar",
+      "size": 1604678,
+      "sha1": "0cb5def66eb569024598aa82f25f9da4051b73fc",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/IExfOT5u/entityculling-fabric-1.10.4-mc1.21.11.jar"
+    },
+    {
+      "file": "ImmediatelyFast-Fabric-1.14.2+1.21.11.jar",
+      "size": 310445,
+      "sha1": "4f17c6b7388f0afc5d24075dc2a294963f78c712",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/QwkfUKSj/ImmediatelyFast-Fabric-1.14.2%2B1.21.11.jar"
+    }
+  ]
+}
