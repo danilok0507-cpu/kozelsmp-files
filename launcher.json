@@ -1,5 +1,5 @@
 {
-  "revision": 43,
+  "revision": 44,
   "launcherVersion": "1.0.0",
   "launcherUrl": "https://github.com/danilok0507-cpu/kozelsmp-files/releases/tag/launcher-1.0.0",
   "server": "f1.rustix.me:35103",
@@ -20,10 +20,10 @@
   ],
   "mods": [
     {
-      "file": "Zombie-1.3.364-Fabric-1.21.11.jar",
-      "size": 26264405,
-      "sha1": "2e5dd82dde917673a1a7ec9b2b32a42710fc7a91",
-      "url": "https://github.com/danilok0507-cpu/kozelsmp-files/releases/download/zombie-1.3.364/Zombie-1.3.364-Fabric-1.21.11.jar"
+      "file": "Zombie-1.3.365-Fabric-1.21.11.jar",
+      "size": 26269481,
+      "sha1": "3163223ad37ff95188bb66df433056028b3c6209",
+      "url": "https://github.com/danilok0507-cpu/kozelsmp-files/releases/download/zombie-1.3.365/Zombie-1.3.365-Fabric-1.21.11.jar"
     },
     {
       "file": "fabric-api-0.141.6+1.21.11.jar",
