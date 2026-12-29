@@ -20,11 +20,11 @@
   ],
   "mods": [
     {
-      "file": "Zombie-1.3.435-Fabric-1.21.11.jar",
-      "size": 29711372,
-      "sha1": "46c2d0b4beb7c8ab7156a1eab0f943144c63af70",
-      "url": "https://github.com/danilok0507-cpu/kozelsmp-files/releases/download/zombie-1.3.435/Zombie-1.3.435-Fabric-1.21.11.jar",
-      "sig": "Rwmwtn9Gk642d13EPaGXxvYd2qDJzXU0IDARhul1gIqFF0qyUra3qKI7L4aBDguRmbtevXJ49zfIVeaUhJIZDA=="
+      "file": "Zombie-1.3.434-Fabric-1.21.11.jar",
+      "size": 29712778,
+      "sha1": "c9b496090ccbb2ed93ff3b68ff1de5cc074cc06b",
+      "url": "https://github.com/danilok0507-cpu/kozelsmp-files/releases/download/zombie-1.3.434/Zombie-1.3.434-Fabric-1.21.11.jar",
+      "sig": "TbSsKmekrySlgDGnVGEseb167Cj/wnRde/L7R/QfR3zRjM8cGkeeG+a9wb5sfi3g2IZ6A1g0VJ5/mgWcXg63BA=="
     },
     {
       "file": "fabric-api-0.141.6+1.21.11.jar",
